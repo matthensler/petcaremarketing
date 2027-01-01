@@ -12,7 +12,7 @@ Static site for petcaremarketing.net. Everything in this folder is what gets ser
 7. IndexNow (Bing and others) runs by itself after each push. To send every page once: Actions > IndexNow > Run workflow.
 
 ## Search engines
-477 of 1081 pages are open to search engines. The rest are city + service pages that are live and linked but marked noindex, so the new domain does not launch with a flood of similar pages. Once the first group is indexed, set `wave=2` in the brand file and rebuild.
+478 of 1081 pages are open to search engines. The rest are city + service pages that are live and linked but marked noindex, so the new domain does not launch with a flood of similar pages. Once the first group is indexed, set `wave=2` in the brand file and rebuild.
 
 ## Before launch
 Have an attorney read the privacy and terms pages. Check the city pages for places you know.
